@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "swipeharbor": {
+      "url": "https://swipeharbor.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:SWIPEHARBOR_MCP_TOKEN}"
+      }
+    }
+  }
+}

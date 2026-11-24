@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.swipeharbor/swipeharbor",
+  "title": "SwipeHarbor",
+  "description": "Search NewsBreak, Rumble and YouTube ads; read evidence, funnels and Rumble transcripts; save ads.",
+  "websiteUrl": "https://swipeharbor.com/mcp",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://swipeharbor.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "OAuth or an account token. Discovery needs no authentication; tool calls require paid MCP access.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

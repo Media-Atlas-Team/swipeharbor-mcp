@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "swipeharbor": {
+      "type": "http",
+      "url": "https://swipeharbor.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:swipeharbor-token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "swipeharbor-token",
+      "type": "promptString",
+      "description": "SwipeHarbor MCP account token",
+      "password": true
+    }
+  ]
+}
