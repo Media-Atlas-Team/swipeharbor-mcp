@@ -20,7 +20,7 @@ This repository contains public documentation and connection manifests for the h
 - **9 live networks:** NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble.
 - **Spoken transcripts:** Timed spoken video transcripts (`searchIn=transcript` and `includeScriptHooks=true`) cover **Rumble video ads**.
 - **Funnel & redirect chains:** Native ads record observed redirect hops and captured landing pages separately from declared URLs.
-- **Pricing:** Start with a **7-day free Pro trial** at [swipeharbor.com/trial](https://swipeharbor.com/trial), then **$66.58/mo billed $799/yr** (saves $160.88/yr) or **$79.99/mo**. Hosted MCP access is included with Pro at no extra fee.
+- **Pricing (Whop billing):** Start with a **$0 3-day free Pro trial** at [swipeharbor.com/plans](https://swipeharbor.com/plans), then **$79.99/mo Pro** (or **$66.58/mo billed $799/yr**), **$149/mo All-Access Bundle** (SwipeHarbor Pro + Mirvio Studio), or **$299/mo 5-Seat Agency**. Hosted MCP (10 tools, 6 prompts, 3 resources) and **7 REST API v1 endpoints** are included with Pro at no extra fee.
 - **Evidence boundaries:** Observation dates, sightings, and run-day spans reflect when SwipeHarbor observed an ad. They do not prove continuous delivery, spend, conversions, ROAS, or profit. Tools read stored evidence only and make no third-party AI calls on your behalf.
 
 ## Connect
@@ -90,7 +90,7 @@ Discoverable via `resources/list`:
 
 ## Access and limits
 
-Unauthenticated `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list` support discovery. Tool calls require an active SwipeHarbor Pro membership (including active 7-day Pro trials). OAuth uses `openid`, `email`, `offline_access`, and `swipeharbor:mcp`.
+Unauthenticated `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list` support discovery. Tool calls require an active SwipeHarbor Pro membership (including active Pro trials). OAuth uses `openid`, `email`, `offline_access`, and `swipeharbor:mcp`.
 
 - [Protected resource metadata](https://swipeharbor.com/.well-known/oauth-protected-resource)
 - [Authorization server metadata](https://swipeharbor.com/.well-known/oauth-authorization-server/api/auth)
