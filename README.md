@@ -1,8 +1,8 @@
-# SwipeHarbor MCP (`v1.3.0`)
+# SwipeHarbor MCP (`v1.4.0`)
 
-Search **9 live ad networks** — **NewsBreak**, **Taboola**, **Outbrain**, **MGID**, **RevContent**, **SmartNews**, **Dianomi**, **YouTube**, and **Rumble** (with timed spoken video transcripts) — directly from your AI assistant across **10 MCP tools**, **6 built-in workflow prompts**, and **3 taxonomy/workflow resources**.
+Search **11 live ad networks** — **NewsBreak**, **Taboola**, **Outbrain**, **MGID**, **RevContent**, **SmartNews**, **Dianomi**, **MSN Native**, **Yahoo Native**, **YouTube**, and **Rumble** (with timed spoken video ad transcripts) — directly from your AI assistant across **13 Hosted MCP tools**, **6 built-in workflow prompts**, and **3 taxonomy/workflow resources**.
 
-Read ad copy, observation dates, sightings, headline swipe banks, spoken Rumble VSL hooks, and observed redirect chains & landing pages; compare creatives side by side; track cross-channel brands; manage watchlists; and organize saved collections inside Claude, ChatGPT, Cursor, VS Code, Grok, or Gemini.
+Read ad copy, observation dates, sightings, headline swipe banks, spoken Rumble video ad hooks, brand dossiers, agency scaling prospects, Mirvio production handoff briefs, and observed redirect chains & landing pages inside Claude, ChatGPT, Cursor, VS Code, Grok, or Gemini.
 
 This repository contains public documentation and connection manifests for the hosted service. It contains no server implementation or self-hosted package.
 
@@ -11,16 +11,16 @@ This repository contains public documentation and connection manifests for the h
 - **Authentication:** OAuth 2.0 (`swipeharbor:mcp`, `offline_access`) or Bearer account token
 - **Setup & docs:** [swipeharbor.com/mcp](https://swipeharbor.com/mcp)
 - **Account connections:** [swipeharbor.com/account#mcp](https://swipeharbor.com/account#mcp)
+- **Live 11-network benchmarks (`742,767+` ads):** [swipeharbor.com/benchmarks](https://swipeharbor.com/benchmarks)
+- **Free Funnel Audit:** [swipeharbor.com/tools/funnel-audit](https://swipeharbor.com/tools/funnel-audit)
 - **Free cross-channel brand lookup:** [swipeharbor.com/brand-ad-lookup](https://swipeharbor.com/brand-ad-lookup)
-- **Telehealth & Online RX ad intelligence:** [swipeharbor.com/ad-spy-for-telehealth](https://swipeharbor.com/ad-spy-for-telehealth)
-- **AI Ad Workflow playbooks:** [swipeharbor.com/ai-ad-workflow](https://swipeharbor.com/ai-ad-workflow)
 
 ## Coverage and pricing
 
-- **9 live networks:** NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble.
-- **Spoken transcripts:** Timed spoken video transcripts (`searchIn=transcript` and `includeScriptHooks=true`) cover **Rumble video ads**.
-- **Funnel & redirect chains:** Native ads record observed redirect hops and captured landing pages separately from declared URLs.
-- **Pricing (Whop billing):** Start with a **$0 3-day free Pro trial** at [swipeharbor.com/plans](https://swipeharbor.com/plans), then **$79.99/mo Pro** (or **$66.58/mo billed $799/yr**), **$149/mo All-Access Bundle** (SwipeHarbor Pro + Mirvio Studio), or **$299/mo 5-Seat Agency**. Hosted MCP (10 tools, 6 prompts, 3 resources) and **7 REST API v1 endpoints** are included with Pro at no extra fee.
+- **11 live networks:** NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native, YouTube, and Rumble (`1,837` enabled native placements across `13` discovery lanes).
+- **Spoken transcripts:** Timed spoken video transcripts (`searchIn=transcript` and `includeScriptHooks=true`) cover **Rumble video ads** (`13,281+` transcripts).
+- **Funnel & redirect chains:** Native and video ads record observed redirect hops and captured landing pages separately from declared URLs.
+- **Pricing (Whop billing):** Start with a **$0 3-day free Pro trial** at [swipeharbor.com/plans](https://swipeharbor.com/plans), then **$79.99/mo Pro** (or **$66.66/mo billed $799.90/yr**), **$149/mo All-Access Bundle** (SwipeHarbor Pro + Mirvio Studio), or **$299/mo 5-Seat Agency**. Hosted MCP (13 tools, 6 prompts, 3 resources) and **7 REST API v1 endpoints** are included with Pro at no extra fee.
 - **Evidence boundaries:** Observation dates, sightings, and run-day spans reflect when SwipeHarbor observed an ad. They do not prove continuous delivery, spend, conversions, ROAS, or profit. Tools read stored evidence only and make no third-party AI calls on your behalf.
 
 ## Connect
@@ -44,17 +44,20 @@ Create an account token under [MCP connections](https://swipeharbor.com/account#
 
 Set the server URL to `https://swipeharbor.com/mcp`. Use OAuth discovery or send `Authorization: Bearer <token>`. The same URL serves the setup page on `GET` and MCP JSON-RPC on `POST`.
 
-## Tools (10)
+## Tools (13)
 
-The 10 tools below match the live `tools/list` response on `https://swipeharbor.com/mcp` (7 read-only research tools and 3 account-scoped workspace write tools):
+The 13 tools below match the live `tools/list` response on `https://swipeharbor.com/mcp` (10 read-only research & handoff tools and 3 account-scoped workspace write tools):
 
 | Tool | Access | Purpose |
 |---|---|---|
-| `search_ads` | Read-only | Search all 9 live networks (`platform=all` or a single network) by keyword, format, category, sort (`newest`, `longest_running`, `most_seen`), `minDays`, `minSightings`, `dedupeHeadlines`, `includeScriptHooks`, `searchIn=transcript\|landing\|destination`, `domain`, or `sameMediaAs`. |
+| `search_ads` | Read-only | Search all 11 live networks (`platform=all` or a single network) by keyword, format, category, sort (`newest`, `longest_running`, `most_seen`), `minDays`, `minSightings`, `dedupeHeadlines`, `includeScriptHooks`, `searchIn=transcript\|landing\|destination`, `domain`, or `sameMediaAs`. |
 | `get_ad_evidence` | Read-only | Read full stored evidence for a single ad: text, advertiser, category provenance, sightings, observation dates, previews, Rumble transcript slices, and device context. |
 | `get_funnel` | Read-only | Read the recorded destination path for an ad, keeping declared links separate from observed redirect hops, captured landing pages, and explicit unavailable steps. |
 | `compare_ads` | Read-only | Compare recorded evidence for 2–4 distinct ads side by side, optionally including Rumble spoken transcripts and hook slices (`includeTranscripts=true`). |
 | `research_groups` | Read-only | Group ads by advertiser (`kind=advertiser`) or landing domain (`kind=destination`) and inspect creatives inside a chosen brand or domain group. |
+| `get_brand_dossier` | Read-only | Read a cross-network brand entity dossier by advertiser slug or landing domain: network distribution, inferred funnel stack, and redirect chains. |
+| `find_scaling_prospects` | Read-only | Rank active advertisers with agency and pay-per-call prospecting opportunities scored from observed channel mix and creative formats. |
+| `build_mirvio_handoff_brief` | Read-only | Generate sanitized 1-click SwipeHarbor-to-Mirvio Studio production handoff links (VSL Breakdown, Script Diff, and Video Masher) plus a structured brief. |
 | `list_saved_ads` | Read-only | List your saved ads and collections, optionally filtered by `collectionId`. |
 | `list_watchlists` | Read-only | List your saved competitor or keyword watchlists with unread alert counts and optional alert matches (`includeAlerts=true`). |
 | `save_ad` | Workspace write | Save an ad to your library and optionally file it into a collection with notes. |
@@ -66,7 +69,7 @@ The 10 tools below match the live `tools/list` response on `https://swipeharbor.
 Discoverable via `prompts/list`:
 
 - `write_headlines` — Draft original native headlines grounded in live high-frequency ad data.
-- `write_video_script` — Draft an original 30–45s video script grounded in spoken Rumble VSL hooks.
+- `write_video_script` — Draft an original 30–45s video script grounded in spoken Rumble video ad hooks.
 - `advertorial_blueprint` — Map an original advertorial structure from observed ad-to-landing funnels.
 - `competitor_teardown` — Group and compare an advertiser or landing domain across networks, hooks, and funnels.
 - `daily_watchlist_briefing` — Summarize unread alerts across your saved watchlists.
@@ -80,14 +83,6 @@ Discoverable via `resources/list`:
 - `swipeharbor://taxonomy/categories` — Valid category and subcategory slugs for exact filtering.
 - `swipeharbor://guide/workflows` — End-to-end research workflows for media buyers, telehealth, ecommerce, affiliate, and agency teams.
 
-## Example prompts
-
-- "Search all 9 networks for GLP-1 and hair-loss telehealth ads running 14+ days, group by advertiser, and show the observed landing page domains."
-- "Pull a deduplicated headline bank of 20 Taboola and Outbrain joint-pain headlines sorted by sightings, with CTAs and destination domains."
-- "Search Rumble video transcripts for 'neuropathy', return 5 pre-sliced 0–10s opening hooks and closing CTAs with timestamps."
-- "Find the longest-running YouTube ads for an ecommerce brand, compare three side by side, and cite the SwipeHarbor library links."
-- "Show the full redirect chain for this native ad. Keep declared links separate from observed landing pages."
-
 ## Access and limits
 
 Unauthenticated `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list` support discovery. Tool calls require an active SwipeHarbor Pro membership (including active Pro trials). OAuth uses `openid`, `email`, `offline_access`, and `swipeharbor:mcp`.
@@ -99,8 +94,6 @@ Pro includes **2,000 tool calls per month** (setup and discovery requests do not
 
 ## Privacy, support and license
 
-Read the [privacy policy](https://swipeharbor.com/privacy) and [terms](https://swipeharbor.com/terms). Never put credentials, account notes, or customer data in a public issue.
-
-The [Glama connector page](https://glama.ai/mcp/connectors/com.swipeharbor/swipeharbor) provides a public directory reference.
+Read the [privacy policy](https://swipeharbor.com/privacy) and [terms](https://swipeharbor.com/terms). Contact `contact@mediaatl.as` for support. Never put credentials, account notes, or customer data in a public issue.
 
 The MIT license covers these repository files. It does not grant free access to the hosted service or rights to third-party ad content.
