@@ -1,25 +1,31 @@
 # SwipeHarbor MCP (`v1.4.0`)
 
-Search **11 live ad networks** — **NewsBreak**, **Taboola**, **Outbrain**, **MGID**, **RevContent**, **SmartNews**, **Dianomi**, **MSN Native**, **Yahoo Native**, **YouTube**, and **Rumble** (with timed spoken video ad transcripts) — directly from your AI assistant across **13 Hosted MCP tools**, **6 built-in workflow prompts**, and **3 taxonomy/workflow resources**.
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.swipeharbor%2Fswipeharbor%20v1.4.0-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/com.swipeharbor%2Fswipeharbor/versions)
+[![SwipeHarbor MCP connector](https://glama.ai/mcp/connectors/com.swipeharbor/swipeharbor/badges/score.svg)](https://glama.ai/mcp/connectors/com.swipeharbor/swipeharbor)
 
-Read ad copy, observation dates, sightings, headline swipe banks, spoken Rumble video ad hooks, brand dossiers, agency scaling prospects, Mirvio production handoff briefs, and observed redirect chains & landing pages inside Claude, ChatGPT, Cursor, VS Code, Grok, or Gemini.
+Search **11+ live ad networks** — **NewsBreak**, **Taboola**, **Outbrain**, **MGID**, **RevContent**, **SmartNews**, **Dianomi**, **MSN Native**, **Yahoo Native**, **YouTube**, and **Rumble** (with timed **Spoken Video Ad Transcripts**), plus **Meta** Social + Native brand tracking — directly from your AI assistant across **13 Hosted MCP tools**, **6 built-in workflow prompts**, and **3 taxonomy/workflow resources**.
+
+Read ad copy, observation dates, sightings, headline swipe banks, spoken Rumble video ad hooks, **Domain Pulse**, **Funnel Audit** signals, **Brand Dossiers**, agency scaling prospects, Mirvio production handoff briefs, and observed redirect chains & landing pages inside Claude, ChatGPT, Cursor, VS Code, Grok, or Gemini.
 
 This repository contains public documentation and connection manifests for the hosted service. It contains no server implementation or self-hosted package.
 
 - **Server URL:** `https://swipeharbor.com/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** OAuth 2.0 (`swipeharbor:mcp`, `offline_access`) or Bearer account token
+- **Official MCP Registry:** [`com.swipeharbor/swipeharbor` (`v1.4.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/com.swipeharbor%2Fswipeharbor/versions)
+- **Glama Connector:** [glama.ai/mcp/connectors/com.swipeharbor/swipeharbor](https://glama.ai/mcp/connectors/com.swipeharbor/swipeharbor)
 - **Setup & docs:** [swipeharbor.com/mcp](https://swipeharbor.com/mcp)
 - **Account connections:** [swipeharbor.com/account#mcp](https://swipeharbor.com/account#mcp)
-- **Live 11-network benchmarks (`742,767+` ads):** [swipeharbor.com/benchmarks](https://swipeharbor.com/benchmarks)
+- **Live 11+-network benchmarks (`745,922+` ads):** [swipeharbor.com/benchmarks](https://swipeharbor.com/benchmarks)
+- **Public Domain Pulse API:** `GET https://swipeharbor.com/api/public/domain-pulse?domain=<domain>`
 - **Free Funnel Audit:** [swipeharbor.com/tools/funnel-audit](https://swipeharbor.com/tools/funnel-audit)
-- **Free cross-channel brand lookup:** [swipeharbor.com/brand-ad-lookup](https://swipeharbor.com/brand-ad-lookup)
+- **Free cross-channel Brand Lookup & Dossiers:** [swipeharbor.com/brand-ad-lookup](https://swipeharbor.com/brand-ad-lookup)
 
 ## Coverage and pricing
 
-- **11 live networks:** NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native, YouTube, and Rumble (`1,837` enabled native placements across `13` discovery lanes).
-- **Spoken transcripts:** Timed spoken video transcripts (`searchIn=transcript` and `includeScriptHooks=true`) cover **Rumble video ads** (`13,281+` transcripts).
-- **Funnel & redirect chains:** Native and video ads record observed redirect hops and captured landing pages separately from declared URLs.
+- **11+ live ad networks:** NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, **MSN Native**, **Yahoo Native**, YouTube, and Rumble (`745,922+` indexed creatives across `1,837` enabled native publisher placements in `13` discovery lanes), plus **Meta** Social + Native tracking via Brand Lookup and the free Chrome extension.
+- **Spoken Video Ad Transcripts:** Timed English spoken video transcripts (`searchIn=transcript` and `includeScriptHooks=true`) cover **Rumble video ads** (`13,313+` transcripts; strict separation between auction **Video Ads** and destination **VSL** landing pages).
+- **Domain Pulse, Funnel Audit & Brand Dossiers:** Query public **Domain Pulse** (`GET /api/public/domain-pulse`), run a zero-login **Funnel Audit** at [swipeharbor.com/tools/funnel-audit](https://swipeharbor.com/tools/funnel-audit), or pull full cross-network **Brand Dossiers** (`get_brand_dossier`) with observed redirect hops, captured landing pages, and destination VSL/payment-processor fingerprints.
 - **Pricing (Whop billing):** Start with a **$0 3-day free Pro trial** at [swipeharbor.com/plans](https://swipeharbor.com/plans), then **$79.99/mo Pro** (or **$66.66/mo billed $799.90/yr**), **$149/mo All-Access Bundle** (SwipeHarbor Pro + Mirvio Studio), or **$299/mo 5-Seat Agency**. Hosted MCP (13 tools, 6 prompts, 3 resources) and **7 REST API v1 endpoints** are included with Pro at no extra fee.
 - **Evidence boundaries:** Observation dates, sightings, and run-day spans reflect when SwipeHarbor observed an ad. They do not prove continuous delivery, spend, conversions, ROAS, or profit. Tools read stored evidence only and make no third-party AI calls on your behalf.
 
@@ -50,12 +56,12 @@ The 13 tools below match the live `tools/list` response on `https://swipeharbor.
 
 | Tool | Access | Purpose |
 |---|---|---|
-| `search_ads` | Read-only | Search all 11 live networks (`platform=all` or a single network) by keyword, format, category, sort (`newest`, `longest_running`, `most_seen`), `minDays`, `minSightings`, `dedupeHeadlines`, `includeScriptHooks`, `searchIn=transcript\|landing\|destination`, `domain`, or `sameMediaAs`. |
-| `get_ad_evidence` | Read-only | Read full stored evidence for a single ad: text, advertiser, category provenance, sightings, observation dates, previews, Rumble transcript slices, and device context. |
+| `search_ads` | Read-only | Search all 11 live indexed networks (`platform=all` or a single network incl. `msn_native` & `yahoo_native`) by keyword, format, category, sort (`newest`, `longest_running`, `most_seen`), `minDays`, `minSightings`, `dedupeHeadlines`, `includeScriptHooks`, `searchIn=transcript\|landing\|destination`, `domain`, or `sameMediaAs`. |
+| `get_ad_evidence` | Read-only | Read full stored evidence for a single ad: text, advertiser, category provenance, sightings, observation dates, previews, Rumble spoken video ad transcript slices, and device context. |
 | `get_funnel` | Read-only | Read the recorded destination path for an ad, keeping declared links separate from observed redirect hops, captured landing pages, and explicit unavailable steps. |
 | `compare_ads` | Read-only | Compare recorded evidence for 2–4 distinct ads side by side, optionally including Rumble spoken transcripts and hook slices (`includeTranscripts=true`). |
 | `research_groups` | Read-only | Group ads by advertiser (`kind=advertiser`) or landing domain (`kind=destination`) and inspect creatives inside a chosen brand or domain group. |
-| `get_brand_dossier` | Read-only | Read a cross-network brand entity dossier by advertiser slug or landing domain: network distribution, inferred funnel stack, and redirect chains. |
+| `get_brand_dossier` | Read-only | Read a cross-network **Brand Dossier** by advertiser slug or landing domain: network distribution, inferred funnel stack, and redirect chains. |
 | `find_scaling_prospects` | Read-only | Rank active advertisers with agency and pay-per-call prospecting opportunities scored from observed channel mix and creative formats. |
 | `build_mirvio_handoff_brief` | Read-only | Generate sanitized 1-click SwipeHarbor-to-Mirvio Studio production handoff links (VSL Breakdown, Script Diff, and Video Masher) plus a structured brief. |
 | `list_saved_ads` | Read-only | List your saved ads and collections, optionally filtered by `collectionId`. |
