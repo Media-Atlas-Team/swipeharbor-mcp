@@ -1,0 +1,44 @@
+runtime: remote
+url: https://swipeharbor.com/mcp
+transport: streamable-http
+name: SwipeHarbor Ad Intelligence
+description: >-
+  Search live direct-response ads, HTTP-verified redirect chains, landing-page
+  funnels, spoken Rumble video ad transcripts, and cross-network brand dossiers
+  across 12 live ad networks (Meta, NewsBreak, YouTube, Rumble, Taboola,
+  Outbrain, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native) with
+  13 Hosted MCP tools.
+homepage: https://swipeharbor.com/mcp
+icon: https://swipeharbor.com/apple-touch-icon.png
+categories:
+  - marketing
+  - research
+  - analytics
+tags:
+  - ad-spy
+  - competitive-intelligence
+  - facebook-ads
+  - meta-ad-library
+  - native-ads
+  - newsbreak-ads
+  - youtube-ads
+  - rumble-transcripts
+  - funnel-analysis
+  - shopify-spy
+auth:
+  type: oauth2
+  protectedResourceMetadata: https://swipeharbor.com/.well-known/oauth-protected-resource
+  scopes:
+    - openid
+    - email
+    - offline_access
+    - swipeharbor:mcp
+  bearerFallback:
+    header: Authorization
+    prefix: "Bearer "
+    description: Optional SwipeHarbor Pro personal MCP token (`shmcp_...`).
+examplePrompts:
+  - "Search live Meta and NewsBreak ads for GLP-1 telehealth offers running 14+ days and group them by landing domain."
+  - "Pull the brand entity dossier for a scaling Medicare advertiser and flag missing native or video channels."
+  - "Find top spoken Rumble video ad transcripts in finance or supplements and break down the 0-10s verbal hooks."
+  - "Inspect the full HTTP redirect chain and Funnelish/Cartpanda/Shopify checkout stack behind this Taboola advertorial ad."

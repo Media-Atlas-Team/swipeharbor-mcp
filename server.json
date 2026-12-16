@@ -2,9 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.swipeharbor/swipeharbor",
   "title": "SwipeHarbor",
-  "description": "11-network ad spy (NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native, YouTube & Rumble): 13 MCP tools.",
+  "description": "12-network ad spy (Meta, NewsBreak, Taboola, Rumble transcripts, YouTube): 13 MCP tools & X-Ray.",
   "websiteUrl": "https://swipeharbor.com/mcp",
-  "version": "1.4.0",
+  "version": "1.4.1",
+  "repository": {
+    "url": "https://github.com/Media-Atlas-Team/swipeharbor-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://swipeharbor.com/favicon-48x48.png",
