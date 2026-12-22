@@ -5,9 +5,9 @@ name: SwipeHarbor Ad Intelligence
 description: >-
   Search live direct-response ads, HTTP-verified redirect chains, landing-page
   funnels, spoken Rumble video ad transcripts, and cross-network brand dossiers
-  across 12 live ad networks (Meta, NewsBreak, YouTube, Rumble, Taboola,
-  Outbrain, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native) with
-  13 Hosted MCP tools.
+  across 13 live ad networks (AppLovin/Axon, Meta, NewsBreak, SmartNews, YouTube,
+  Rumble, Taboola, Outbrain/Teads, MGID, RevContent, Dianomi, MSN Native, Yahoo
+  Native) with 13 Hosted MCP tools.
 homepage: https://swipeharbor.com/mcp
 icon: https://swipeharbor.com/apple-touch-icon.png
 categories:
@@ -16,6 +16,9 @@ categories:
   - analytics
 tags:
   - ad-spy
+  - applovin-ads
+  - axon-ads
+  - teads-ads
   - competitive-intelligence
   - facebook-ads
   - meta-ad-library
@@ -38,7 +41,8 @@ auth:
     prefix: "Bearer "
     description: Optional SwipeHarbor Pro personal MCP token (`shmcp_...`).
 examplePrompts:
+  - "Show scaling DTC brands running AppLovin / Axon rewarded video ads into Shopify bundles and compare their funnels to Meta."
   - "Search live Meta and NewsBreak ads for GLP-1 telehealth offers running 14+ days and group them by landing domain."
   - "Pull the brand entity dossier for a scaling Medicare advertiser and flag missing native or video channels."
   - "Find top spoken Rumble video ad transcripts in finance or supplements and break down the 0-10s verbal hooks."
-  - "Inspect the full HTTP redirect chain and Funnelish/Cartpanda/Shopify checkout stack behind this Taboola advertorial ad."
+  - "Inspect the full HTTP redirect chain and Funnelish/Cartpanda/Shopify checkout stack behind this Taboola or Outbrain/Teads advertorial ad."
