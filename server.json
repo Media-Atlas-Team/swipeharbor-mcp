@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.swipeharbor/swipeharbor",
   "title": "SwipeHarbor",
-  "description": "13-network ad spy (Meta, AppLovin, NewsBreak, Teads, Rumble transcripts): 13 MCP tools & funnels.",
+  "description": "13-network ad spy: AppLovin, NewsBreak, Taboola, YouTube, Rumble transcripts & funnels. 13 MCP tools",
   "websiteUrl": "https://swipeharbor.com/mcp",
-  "version": "1.5.0",
+  "version": "1.4.0",
   "repository": {
     "url": "https://github.com/Media-Atlas-Team/swipeharbor-mcp",
     "source": "github"

@@ -2,13 +2,18 @@ runtime: remote
 url: https://swipeharbor.com/mcp
 transport: streamable-http
 name: SwipeHarbor Ad Intelligence
+version: 1.4.0
 description: >-
-  Search live direct-response ads, HTTP-verified redirect chains, landing-page
-  funnels, spoken Rumble video ad transcripts, and cross-network brand dossiers
-  across 13 live ad networks (AppLovin/Axon, Meta, NewsBreak, SmartNews, YouTube,
-  Rumble, Taboola, Outbrain/Teads, MGID, RevContent, Dianomi, MSN Native, Yahoo
-  Native) with 13 Hosted MCP tools.
+  Hosted ad-research MCP server: 13 tools, 6 prompts, and 3 resources over a
+  library of 1.3M+ observed ad creatives across 13 ad networks. Search ads,
+  read HTTP-verified redirect chains and captured landing pages, pull
+  cross-network brand dossiers, and read timed spoken transcripts for Rumble
+  video ads. The MCP platform filter searches 11 networks directly (NewsBreak,
+  Taboola, MGID, Outbrain, RevContent, Dianomi, SmartNews, MSN Native, Yahoo
+  Native, YouTube, and Rumble); Meta and AppLovin / Axon creatives are available
+  in the web library and public pages.
 homepage: https://swipeharbor.com/mcp
+repository: https://github.com/Media-Atlas-Team/swipeharbor-mcp
 icon: https://swipeharbor.com/apple-touch-icon.png
 categories:
   - marketing
@@ -16,18 +21,17 @@ categories:
   - analytics
 tags:
   - ad-spy
-  - applovin-ads
-  - axon-ads
-  - teads-ads
+  - ad-intelligence
   - competitive-intelligence
-  - facebook-ads
-  - meta-ad-library
   - native-ads
   - newsbreak-ads
+  - taboola
+  - outbrain
   - youtube-ads
   - rumble-transcripts
   - funnel-analysis
-  - shopify-spy
+  - insurance-ads
+  - applovin-ads
 auth:
   type: oauth2
   protectedResourceMetadata: https://swipeharbor.com/.well-known/oauth-protected-resource
@@ -39,10 +43,10 @@ auth:
   bearerFallback:
     header: Authorization
     prefix: "Bearer "
-    description: Optional SwipeHarbor Pro personal MCP token (`shmcp_...`).
+    description: SwipeHarbor Pro account MCP token (shmcp_...), created at https://swipeharbor.com/account#mcp
 examplePrompts:
-  - "Show scaling DTC brands running AppLovin / Axon rewarded video ads into Shopify bundles and compare their funnels to Meta."
-  - "Search live Meta and NewsBreak ads for GLP-1 telehealth offers running 14+ days and group them by landing domain."
-  - "Pull the brand entity dossier for a scaling Medicare advertiser and flag missing native or video channels."
-  - "Find top spoken Rumble video ad transcripts in finance or supplements and break down the 0-10s verbal hooks."
-  - "Inspect the full HTTP redirect chain and Funnelish/Cartpanda/Shopify checkout stack behind this Taboola or Outbrain/Teads advertorial ad."
+  - "Find NewsBreak auto insurance ads that ran 30 days or more and show the hooks."
+  - "Show the full redirect chain and landing page for this SwipeHarbor ad URL."
+  - "Group Taboola ads for car insurance by landing domain and list the top 10 domains."
+  - "Pull spoken hooks from Rumble video ads about supplements and draft three original 30-second scripts."
+  - "Build a brand dossier for this domain and show which networks it runs on."
