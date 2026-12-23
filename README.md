@@ -186,9 +186,9 @@ Discoverable via `resources/list`:
 ## Access, Pricing & Limits
 
 - **Discovery:** Unauthenticated `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list` (30 requests/minute per IP).
-- **Tool Calls & Quota:** Require an active SwipeHarbor Pro membership (including active `$0` 3-day Pro trial via Whop). Pro includes **2,000 tool calls per month** shared with the 7-endpoint REST API v1 — no extra fee for MCP or REST API.
+- **Tool Calls & Quota:** Require an active SwipeHarbor Pro membership (including active `$7` 3-day Pro trial via Whop). Pro includes **2,000 tool calls per month** shared with the 7-endpoint REST API v1 — no extra fee for MCP or REST API.
 - **Plans ([`swipeharbor.com/plans`](https://swipeharbor.com/plans)):**
-  - **Pro:** `$79.99/month` or `$799.90/year` (`$66.66/month`, 3-day trial via Whop)
+  - **Pro:** `$79.99/month` or `$799.90/year` (`$66.66/month`; `$7` 3-day trial on Monthly Pro via Whop)
   - **All-Access Bundle:** `$149/month` (SwipeHarbor Pro + [Mirvio Studio](https://mirvio.ai) — 21 combined Hosted MCP tools across [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp) and [`Media-Atlas-Team/mirvio-mcp`](https://github.com/Media-Atlas-Team/mirvio-mcp))
   - **Agency:** `$299/month` for 5 seats
   - **Affiliate Program:** 35% lifetime recurring commission via Whop at [`swipeharbor.com/partners`](https://swipeharbor.com/partners)
