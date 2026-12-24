@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.swipeharbor/swipeharbor",
   "title": "SwipeHarbor",
-  "description": "13-network ad spy: AppLovin, NewsBreak, Taboola, YouTube, Rumble transcripts & funnels. 13 MCP tools",
+  "description": "13-network ad spy: Meta, AppLovin, NewsBreak, YouTube, Native & Rumble transcripts (13 MCP tools).",
   "websiteUrl": "https://swipeharbor.com/mcp",
   "version": "1.4.0",
   "repository": {
@@ -38,7 +38,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for discovery; tool calls use OAuth 2.0 (scope swipeharbor:mcp) or a Bearer account token with active SwipeHarbor Pro membership.",
+          "description": "Optional for initialize/tools/list discovery; tool calls use OAuth 2.0 (scope swipeharbor:mcp) or a personal Bearer token (shmcp_...) with active SwipeHarbor Pro ($7 3-day trial, then $79.99/mo) or $149/mo All-Access Bundle.",
           "isRequired": false,
           "isSecret": true
         }

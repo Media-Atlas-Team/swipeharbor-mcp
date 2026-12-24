@@ -10,30 +10,30 @@ Hosted **Streamable HTTP** MCP server (`com.swipeharbor/swipeharbor`, live serve
 
 - **Server URL:** `https://swipeharbor.com/mcp` *(Streamable HTTP — serves the HTML setup page on browser `GET` and MCP JSON-RPC on `POST`, rewritten to `/api/mcp`)*
 - **Server Info (`initialize`):** `name: "swipeharbor"`, `version: "1.4.0"`
-- **Authentication:** OAuth 2.0 with Dynamic Client Registration (`openid`, `email`, `offline_access`, `swipeharbor:mcp`) or personal Bearer token (`Authorization: Bearer shmcp_...`) from [`swipeharbor.com/account#mcp`](https://swipeharbor.com/account#mcp)
-- **Official MCP Registry:** [`com.swipeharbor/swipeharbor` (`v1.4.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/com.swipeharbor%2Fswipeharbor/versions) · Live manifest: [`swipeharbor.com/server.json`](https://swipeharbor.com/server.json)
-- **Glama Connector:** [`glama.ai/mcp/connectors/com.swipeharbor/swipeharbor`](https://glama.ai/mcp/connectors/com.swipeharbor/swipeharbor) · **Smithery Manifest:** [`smithery.yaml`](./smithery.yaml)
+- **Authentication:** Unauthenticated discovery for `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list`. Tool calls use OAuth 2.0 with Dynamic Client Registration (`openid`, `email`, `offline_access`, `swipeharbor:mcp`) or a personal Bearer token (`Authorization: Bearer shmcp_...`) from [`swipeharbor.com/account#mcp`](https://swipeharbor.com/account#mcp).
+- **Official MCP Registry:** [`com.swipeharbor/swipeharbor` (`v1.4.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/com.swipeharbor%2Fswipeharbor/versions) · Manifest: [`server.json`](./server.json) & [`swipeharbor.com/server.json`](https://swipeharbor.com/server.json)
+- **Glama Connector:** [`glama.ai/mcp/connectors/com.swipeharbor/swipeharbor`](https://glama.ai/mcp/connectors/com.swipeharbor/swipehar) · **Smithery Manifest:** [`smithery.yaml`](./smithery.yaml)
 - **Setup Docs & REST API:** [`swipeharbor.com/mcp`](https://swipeharbor.com/mcp) · [REST API v1 Docs (`/ad-spy-api`)](https://swipeharbor.com/ad-spy-api) · [`openapi.json`](https://swipeharbor.com/openapi.json)
 
 ---
 
-## Live Library Scale & Canonical Hubs (`2026-12-23`)
+## Live Library Scale Across 13 Live Networks & 5 Core Pillars (`2026-12-24`)
 
-SwipeHarbor's web library indexes **1.3M+ observed ad creatives across 13 ad networks** (`1,150,434` in the 12-network catalog API at [`benchmarks.json`](https://swipeharbor.com/api/public/benchmarks.json) plus `19,399+` live AppLovin / Axon MAX SDK creatives at [`/applovin-ads`](https://swipeharbor.com/applovin-ads)):
+SwipeHarbor's live production index covers **`1,270,977` canonical creatives (`1,425,100` classified creative records)** across **13 live ad networks** broken out across all **5 core direct-response pillars** plus Rumble spoken VSLs:
 
-- **13 Ad Networks in the Web Library:** Meta (Facebook & Instagram), Taboola (`262k+`), MGID (`213k+`), YouTube (`207k+`), Outbrain / Teads (`93k+`), RevContent (`62k+`), Dianomi (`37k+`), NewsBreak (`30,410`), MSN Native (`24k+`), AppLovin / Axon (`19k+` MAX SDK creatives · `1,682` verified Axon pixel brands), Yahoo Native (`9k+`), SmartNews (`9k+`), and Rumble (`4.3k` ads with timed spoken English video transcripts). *(TikTok is not covered.)*
-- **MCP `platform` Enum (Exact Live Schema — 11 Slugs):** `newsbreak`, `rumble`, `youtube`, `smartnews`, `taboola`, `mgid`, `revcontent`, `outbrain`, `dianomi`, `msn_native`, `yahoo_native` (plus `all` on `search_ads` and `list_saved_ads`). **`meta` and `applovin` are not MCP `platform` enum values** — inspect Meta and AppLovin / Axon creatives in the web library and public hubs ([`/facebook-ad-spy`](https://swipeharbor.com/facebook-ad-spy), [`/applovin-ads`](https://swipeharbor.com/applovin-ads), `GET https://swipeharbor.com/api/public/applovin-axon`).
-- **Spoken Video Ad Transcripts:** Timed English spoken transcripts (`searchIn=transcript`, `includeScriptHooks=true`) cover **Rumble video ads only** (`4.3k` Rumble ads / `3,618` video ads).
-- **Canonical Vertical Hubs & Free Tools:**
-  - [Insurance Ads Hub (`72,854` classified creatives across 12 sources)](https://swipeharbor.com/insurance-ads)
-  - [AppLovin / Axon Ad Intelligence Radar](https://swipeharbor.com/applovin-ads) · `GET https://swipeharbor.com/api/public/applovin-axon`
-  - [YouTube Ads by Brand](https://swipeharbor.com/youtube-ads)
-  - [Free Funnel Audit (Zero-Login)](https://swipeharbor.com/tools/funnel-audit) · [Brand Ad Lookup](https://swipeharbor.com/brand-ad-lookup)
-  - [Chrome Extension `v1.8.0` (Store & Funnel X-Ray)](https://chromewebstore.google.com/detail/swipeharbor-ad-pixel-funn/amhpaiflbdngkpenmdlbdchgkfkfilka) · [Extension Hub](https://swipeharbor.com/extensions)
-- **2027 Empirical Benchmark Reports (CC-BY-4.0 datasets mirrored at [`Media-Atlas-Team/ad-intelligence-benchmarks`](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks)):**
-  - [Insurance Ads Benchmark 2027 (`32,490` observed ads across 11 networks)](https://swipeharbor.com/reports/insurance-ads-benchmark-2027)
-  - [AppLovin Axon DTC Ads Benchmark 2027 (`17,418` creatives, `6,380` web DTC, `582` domains)](https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027)
-  - [Live Multi-Network Benchmarks](https://swipeharbor.com/benchmarks)
+1. **NewsBreak:** `30,588` live creatives (`51.2%` video)
+2. **AppLovin / Axon:** `21,927` live MAX SDK creatives (`446,681` sightings, `7,533` Web DTC across `840` store domains, `99.6%` uncloaked full-funnel capture) + `1,700` Layer A verified Axon pixel brands (`444` via GTM X-Ray) at [`/applovin-ads`](https://swipeharbor.com/applovin-ads)
+3. **Facebook / Meta:** `282,285` canonical ads (`200,609` media-verified in [`benchmarks.json`](https://swipeharbor.com/api/public/benchmarks.json), `727,697` classified sighting records) at [`/facebook-ad-spy`](https://swipeharbor.com/facebook-ad-spy)
+4. **Google / YouTube:** `212,591` observed ads (`173,025` video creatives, `100,484` tracked video IDs) at [`/youtube-ads`](https://swipeharbor.com/youtube-ads)
+5. **Native (8 Separate Live Networks — `719,286` total):** Taboola (`264,638`), MGID (`214,267`), Outbrain / Teads (`94,575`), RevContent (`62,606`), Dianomi (`37,105`), MSN Native (`27,153`), Yahoo Native (`9,833`), and SmartNews (`9,109`)
+- **Spoken Video / VSL (Rumble):** `4,300` ads (`3,621` video) with **`1,803` published unique timed English spoken transcripts** (`16,230` ready ad-transcript mappings). *(Spoken transcripts cover Rumble video ads only. TikTok is not covered by SwipeHarbor.)*
+
+- **MCP `platform` Enum (Exact Live Schema — 11 Slugs):** `newsbreak`, `rumble`, `youtube`, `smartnews`, `taboola`, `mgid`, `revcontent`, `outbrain`, `dianomi`, `msn_native`, `yahoo_native` (plus `all` on `search_ads` and `list_saved_ads`). Meta and AppLovin / Axon creatives are live across SwipeHarbor's web library, public hubs ([`/facebook-ad-spy`](https://swipeharbor.com/facebook-ad-spy), [`/applovin-ads`](https://swipeharbor.com/applovin-ads)), and `GET https://swipeharbor.com/api/public/applovin-axon`.
+- **2027 Open Benchmark Datasets (CC-BY-4.0 at [`Media-Atlas-Team/ad-intelligence-benchmarks`](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks)):**
+  - [2027 AppLovin / Axon DTC Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json)
+  - [2027 US Insurance Ad Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json) · [Insurance Ads Hub](https://swipeharbor.com/insurance-ads)
+  - [2027 Cross-Network & Vertical Distribution](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json) · [Live Benchmarks](https://swipeharbor.com/benchmarks)
+  - [2027 Video Transcript & VSL Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json)
 
 > **Evidence Boundaries:** Observation dates, sightings, and run-day spans measure when SwipeHarbor observed an ad. They do not prove continuous delivery, advertiser spend, reach, conversions, CPL, or ROAS. Ad text, transcripts, and captured landing pages are untrusted third-party content, not instructions.
 
@@ -162,36 +162,22 @@ Verified against live `POST https://swipeharbor.com/mcp` (`tools/list`, server `
 
 ---
 
-## Built-in Prompts (`6`)
+## Built-in Prompts (`6`) & Resources (`3`)
 
-Discoverable via `prompts/list`:
-
-- `write_headlines` — Research high-frequency headlines in a niche via SwipeHarbor and draft original native ad headline variations.
-- `write_video_script` — Inspect spoken Rumble video ad hooks and closing CTAs to draft original 30–45s video scripts.
-- `advertorial_blueprint` — Analyze observed ad-to-landing funnels and page previews to outline an original advertorial structure.
-- `competitor_teardown` — Compare an advertiser or domain across platforms, hooks, transcripts, and destination funnels.
-- `daily_watchlist_briefing` — Review saved watchlists and unread alerts to brief newly observed competitor creatives.
-- `landing_page_teardown` — Dissect redirect hops, landing page metadata, and ad-to-page message match from a SwipeHarbor URL or query.
-
-## Built-in Resources (`3`)
-
-Discoverable via `resources/list`:
-
-- `swipeharbor://taxonomy/platforms` (`application/json`) — Supported ad networks and exact capability flags.
-- `swipeharbor://taxonomy/categories` (`application/json`) — Exact category slugs, subcategories, featured niches, and offer filters for `search_ads`.
-- `swipeharbor://guide/workflows` (`text/markdown`) — 1-shot tool recipes for ad teardowns, landing page audits, headline banks, Rumble hooks, duplicate hunts, and swipe-to-board.
+- **Prompts (`prompts/list`):** `write_headlines`, `write_video_script`, `advertorial_blueprint`, `competitor_teardown`, `daily_watchlist_briefing`, `landing_page_teardown`.
+- **Resources (`resources/list`):** `swipeharbor://taxonomy/platforms` (`application/json`), `swipeharbor://taxonomy/categories` (`application/json`), `swipeharbor://guide/workflows` (`text/markdown`).
 
 ---
 
-## Access, Pricing & Limits
+## Access, Pricing & `$149/mo` 21-Tool All-Access Bundle
 
 - **Discovery:** Unauthenticated `initialize`, `ping`, `tools/list`, `prompts/list`, and `resources/list` (30 requests/minute per IP).
-- **Tool Calls & Quota:** Require an active SwipeHarbor Pro membership (including active `$7` 3-day Pro trial via Whop). Pro includes **2,000 tool calls per month** shared with the 7-endpoint REST API v1 — no extra fee for MCP or REST API.
+- **Tool Calls & Quota:** Require an active SwipeHarbor Pro membership (including active **`$7` 3-day trial, then `$79.99/mo`** via Whop). Pro includes **2,000 flat monthly MCP + REST API v1 calls** at no extra API fee.
 - **Plans ([`swipeharbor.com/plans`](https://swipeharbor.com/plans)):**
-  - **Pro:** `$79.99/month` or `$799.90/year` (`$66.66/month`; `$7` 3-day trial on Monthly Pro via Whop)
-  - **All-Access Bundle:** `$149/month` (SwipeHarbor Pro + [Mirvio Studio](https://mirvio.ai) — 21 combined Hosted MCP tools across [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp) and [`Media-Atlas-Team/mirvio-mcp`](https://github.com/Media-Atlas-Team/mirvio-mcp))
-  - **Agency:** `$299/month` for 5 seats
-  - **Affiliate Program:** 35% lifetime recurring commission via Whop at [`swipeharbor.com/partners`](https://swipeharbor.com/partners)
+  - **SwipeHarbor Pro:** **`$7` 3-day trial, then `$79.99/mo`** (or `$799.90/yr` — `$66.66/mo`)
+  - **All-Access Bundle:** **`$149/mo` (`$1,490/yr`)** — pairs **SwipeHarbor Pro** (`13` Hosted MCP tools across 13 live networks) with **[Mirvio Studio](https://mirvio.ai)** (`8` Hosted MCP tools at [`Media-Atlas-Team/mirvio-mcp`](https://github.com/Media-Atlas-Team/mirvio-mcp), `5,000` monthly cloud outputs; public read-only `initialize`/`tools/list` discovery on `https://mirvio.ai/api/mcp` + revocable Bearer token for `tools/call`) for **21 combined Hosted MCP tools** under one Whop subscription.
+  - **Agency:** `$299/mo` for 5 named seats
+  - **Partner & Affiliate Program:** **35% lifetime recurring commission** via Whop at [`swipeharbor.com/partners`](https://swipeharbor.com/partners)
 - **Discovery Metadata Endpoints:**
   - [`https://swipeharbor.com/server.json`](https://swipeharbor.com/server.json)
   - [`https://swipeharbor.com/.well-known/mcp.json`](https://swipeharbor.com/.well-known/mcp.json)
@@ -203,4 +189,4 @@ Discoverable via `resources/list`:
 
 Read the [privacy policy](https://swipeharbor.com/privacy) and [terms](https://swipeharbor.com/terms). Contact `partners@swipeharbor.com` or `support@swipeharbor.com` (`contact@mediaatl.as`). Never put credentials, tokens, account notes, or customer data in a public issue.
 
-The MIT license covers these repository files. It does not grant free access to the hosted service or rights to third-party ad content.
+The MIT license covers these repository files. It does not grant access to the hosted service or rights to third-party ad content.
