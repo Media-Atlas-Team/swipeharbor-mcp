@@ -17,23 +17,25 @@ Hosted **Streamable HTTP** MCP server (`com.swipeharbor/swipeharbor`, live serve
 
 ---
 
-## Live Library Scale Across 13 Live Networks & 5 Core Pillars (`2026-12-24`)
+## Live Library Scale Across 13 Live Networks & 5 Core Pillars (`2026-12-25`)
 
-SwipeHarbor's live production index covers **`1,270,977` canonical creatives (`1,425,100` classified creative records)** across **13 live ad networks** broken out across all **5 core direct-response pillars** plus Rumble spoken VSLs:
+SwipeHarbor's live production index covers **`1,045,075` canonical creatives (`1,004,633+` live indexed ads)** across **13 live ad networks** broken out across all **5 core direct-response pillars** plus Rumble spoken VSLs, with **`2,448+` published spoken video transcripts across 4 networks** (verified `2026-12-25T01:57:00Z`):
 
-1. **NewsBreak:** `30,588` live creatives (`51.2%` video)
-2. **AppLovin / Axon:** `21,927` live MAX SDK creatives (`446,681` sightings, `7,533` Web DTC across `840` store domains, `99.6%` uncloaked full-funnel capture) + `1,700` Layer A verified Axon pixel brands (`444` via GTM X-Ray) at [`/applovin-ads`](https://swipeharbor.com/applovin-ads)
-3. **Facebook / Meta:** `282,285` canonical ads (`200,609` media-verified in [`benchmarks.json`](https://swipeharbor.com/api/public/benchmarks.json), `727,697` classified sighting records) at [`/facebook-ad-spy`](https://swipeharbor.com/facebook-ad-spy)
-4. **Google / YouTube:** `212,591` observed ads (`173,025` video creatives, `100,484` tracked video IDs) at [`/youtube-ads`](https://swipeharbor.com/youtube-ads)
-5. **Native (8 Separate Live Networks — `719,286` total):** Taboola (`264,638`), MGID (`214,267`), Outbrain / Teads (`94,575`), RevContent (`62,606`), Dianomi (`37,105`), MSN Native (`27,153`), Yahoo Native (`9,833`), and SmartNews (`9,109`)
-- **Spoken Video / VSL (Rumble):** `4,300` ads (`3,621` video) with **`1,803` published unique timed English spoken transcripts** (`16,230` ready ad-transcript mappings). *(Spoken transcripts cover Rumble video ads only. TikTok is not covered by SwipeHarbor.)*
+1. **NewsBreak:** `30,962+` live creatives + `223` published spoken video transcripts at [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy)
+2. **AppLovin / Axon:** `34,841+` live MAX SDK creatives (`10,800+` Web DTC creatives, `223` published spoken video transcripts) + `1,691` verified Axon pixel brands across `7,783` scanned domains (`21.7%` adoption) at [`/applovin-ads`](https://swipeharbor.com/applovin-ads) & free [`/tools/applovin-axon-checker`](https://swipeharbor.com/tools/applovin-axon-checker)
+3. **Facebook / Meta:** `312,736+` canonical deduplicated creatives at [`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy)
+4. **Google / YouTube:** `221,474+` indexed creatives (`98.53%` funnel coverage, `186` published spoken video transcripts) at [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy)
+5. **Native (8 Separate Live US Networks — `440,758` canonical total):** MGID (`209,783`), Taboola (`85,502`), Outbrain / Teads (`66,433`), MSN Native (`32,557`), RevContent (`26,550`), Yahoo Native (`10,041`), Dianomi (`8,195`), and SmartNews (`1,657`)
+- **Spoken Video / VSL Transcripts (`2,448+` across 4 networks):** Rumble (`1,816` published transcripts from `4,304` canonical ads), AppLovin Web DTC (`223`), NewsBreak (`223`), and YouTube (`186`). *(TikTok is not covered by SwipeHarbor.)*
 
-- **MCP `platform` Enum (Exact Live Schema — 11 Slugs):** `newsbreak`, `rumble`, `youtube`, `smartnews`, `taboola`, `mgid`, `revcontent`, `outbrain`, `dianomi`, `msn_native`, `yahoo_native` (plus `all` on `search_ads` and `list_saved_ads`). Meta and AppLovin / Axon creatives are live across SwipeHarbor's web library, public hubs ([`/facebook-ad-spy`](https://swipeharbor.com/facebook-ad-spy), [`/applovin-ads`](https://swipeharbor.com/applovin-ads)), and `GET https://swipeharbor.com/api/public/applovin-axon`.
+- **Free Zero-Login Lookup Tools:** [AppLovin / Axon Pixel & Ad Checker (`/tools/applovin-axon-checker`)](https://swipeharbor.com/tools/applovin-axon-checker) · [Cross-Network Brand Ad Lookup (`/brand-ad-lookup`)](https://swipeharbor.com/brand-ad-lookup) · [2027 State of Direct-Response Ads (`/state-of-direct-response-ads-2027`)](https://swipeharbor.com/state-of-direct-response-ads-2027)
+- **MCP `platform` Enum (Exact Live Schema — 11 Slugs):** `newsbreak`, `rumble`, `youtube`, `smartnews`, `taboola`, `mgid`, `revcontent`, `outbrain`, `dianomi`, `msn_native`, `yahoo_native` (plus `all` on `search_ads` and `list_saved_ads`). Meta and AppLovin / Axon creatives are live across SwipeHarbor's web library, public hubs ([`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy), [`/applovin-ads`](https://swipeharbor.com/applovin-ads)), and `GET https://swipeharbor.com/api/public/applovin-axon`.
 - **2027 Open Benchmark Datasets (CC-BY-4.0 at [`Media-Atlas-Team/ad-intelligence-benchmarks`](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks)):**
+  - [Latest 5-Pillar Live Index (`data/latest.json`)](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json)
   - [2027 AppLovin / Axon DTC Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json)
   - [2027 US Insurance Ad Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json) · [Insurance Ads Hub](https://swipeharbor.com/insurance-ads)
   - [2027 Cross-Network & Vertical Distribution](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json) · [Live Benchmarks](https://swipeharbor.com/benchmarks)
-  - [2027 Video Transcript & VSL Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json)
+  - [2027 Multi-Network Video Transcript & VSL Index](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json)
 
 > **Evidence Boundaries:** Observation dates, sightings, and run-day spans measure when SwipeHarbor observed an ad. They do not prove continuous delivery, advertiser spend, reach, conversions, CPL, or ROAS. Ad text, transcripts, and captured landing pages are untrusted third-party content, not instructions.
 
