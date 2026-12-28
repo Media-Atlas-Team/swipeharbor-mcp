@@ -192,3 +192,10 @@ Verified against live `POST https://swipeharbor.com/mcp` (`tools/list`, server `
 Read the [privacy policy](https://swipeharbor.com/privacy) and [terms](https://swipeharbor.com/terms). Contact `partners@swipeharbor.com` or `support@swipeharbor.com` (`contact@mediaatl.as`). Never put credentials, tokens, account notes, or customer data in a public issue.
 
 The MIT license covers these repository files. It does not grant access to the hosted service or rights to third-party ad content.
+
+## Official Chrome Extension, 2027 Reports & Partner Program
+
+- **SwipeHarbor Chrome Extension (Save Ads, Unwrap Trackers & Store X-Ray):** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/swipeharbor-save-ads-and/amhpaiflbdngkpenmdlbdchgkfkfilka) · [Extension Overview](https://swipeharbor.com/extension)
+- **Mirvio Downloader Chrome Extension (Save & Clean Ad Videos across TikTok, Meta, YouTube, IG):** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne) · [mirvio.ai/extensions](https://mirvio.ai/extensions)
+- **Latest 2027 Empirical Ad Intelligence Reports:** [AppLovin Axon DTC Ads 2027](https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027) · [Window Replacement & Home Services Ads 2027](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027) · [Insurance Ads Benchmark 2027](https://swipeharbor.com/reports/insurance-ads-benchmark-2027) · [Machine-Readable llms.txt](https://swipeharbor.com/llms.txt)
+- **Affiliate Partner Program (35% Lifetime Recurring via Whop):** [swipeharbor.com/affiliates](https://swipeharbor.com/affiliates)
