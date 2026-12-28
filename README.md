@@ -199,3 +199,12 @@ The MIT license covers these repository files. It does not grant access to the h
 - **Mirvio Downloader Chrome Extension (Save & Clean Ad Videos across TikTok, Meta, YouTube, IG):** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne) · [mirvio.ai/extensions](https://mirvio.ai/extensions)
 - **Latest 2027 Empirical Ad Intelligence Reports:** [AppLovin Axon DTC Ads 2027](https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027) · [Window Replacement & Home Services Ads 2027](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027) · [Insurance Ads Benchmark 2027](https://swipeharbor.com/reports/insurance-ads-benchmark-2027) · [Machine-Readable llms.txt](https://swipeharbor.com/llms.txt)
 - **Affiliate Partner Program (35% Lifetime Recurring via Whop):** [swipeharbor.com/affiliates](https://swipeharbor.com/affiliates)
+
+---
+
+## Latest 2027 Vertical Reports, Mirvio Meta Bulk Uploader & Affiliate Program (`2026-12-28`)
+
+- **2027 Window Replacement & Home Services Ad Report (`89,246+` creatives across 12 networks):** [`swipeharbor.com/reports/home-services-window-replacement-ads-2027`](https://swipeharbor.com/reports/home-services-window-replacement-ads-2027)
+- **2027 GLP-1, Weight Loss & Supplements Ad Report (`24,479` creatives across 9 networks):** [`swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
+- **All-Access Bundle (`$149/mo`) + Mirvio Direct Meta Marketing API v25.0 Bulk Uploader:** [`swipeharbor.com/bundle`](https://swipeharbor.com/bundle) · [`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader) (replaces `$249–$599/mo` AdManage.ai + standalone ad spies in one workflow).
+- **Live Creator Code & 35% Recurring Affiliates:** Use **`CREATOR20`** at Whop checkout for **20% off every recurring payment**, or earn **35% lifetime recurring commissions** at [`swipeharbor.com/affiliates`](https://swipeharbor.com/affiliates) and [`mirvio.ai/affiliates`](https://mirvio.ai/affiliates).
