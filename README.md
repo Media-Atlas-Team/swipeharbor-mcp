@@ -204,7 +204,7 @@ The MIT license covers these repository files. It does not grant access to the h
 
 ## Latest 2027 Vertical Reports, Mirvio Meta Bulk Uploader & Affiliate Program (`2026-12-28`)
 
-- **2027 Window Replacement & Home Services Ad Report (`89,246+` creatives across 12 networks):** [`swipeharbor.com/reports/home-services-window-replacement-ads-2027`](https://swipeharbor.com/reports/home-services-window-replacement-ads-2027)
+- **2027 Window Replacement & Home Services Ad Report (`89,246+` creatives across 12 networks):** [`swipeharbor.com/reports/window-replacement-home-services-ads-2027`](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027)
 - **2027 GLP-1, Weight Loss & Supplements Ad Report (`24,479` creatives across 9 networks):** [`swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
 - **All-Access Bundle (`$149/mo`) + Mirvio Direct Meta Marketing API v25.0 Bulk Uploader:** [`swipeharbor.com/bundle`](https://swipeharbor.com/bundle) · [`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader) (replaces `$249–$599/mo` AdManage.ai + standalone ad spies in one workflow).
 - **Live Creator Code & 35% Recurring Affiliates:** Use **`CREATOR20`** at Whop checkout for **20% off every recurring payment**, or earn **35% lifetime recurring commissions** at [`swipeharbor.com/affiliates`](https://swipeharbor.com/affiliates) and [`mirvio.ai/affiliates`](https://mirvio.ai/affiliates).
