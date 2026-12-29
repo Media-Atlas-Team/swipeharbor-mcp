@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.swipeharbor/swipeharbor",
-  "title": "SwipeHarbor",
-  "description": "13-network ad spy: Meta, AppLovin, NewsBreak, YouTube, Native & Rumble transcripts (13 MCP tools).",
-  "websiteUrl": "https://swipeharbor.com/mcp",
-  "version": "1.4.0",
+  "title": "SwipeHarbor \u2014 13-Network Ad Spy & Affiliate Intelligence",
+  "description": "13-network ad spy: Meta, AppLovin, NewsBreak, YouTube, 8 Native & Rumble VSL transcripts (2.2M+ ads)",
+  "websiteUrl": "https://swipeharbor.com/for-agents",
+  "version": "1.5.0",
   "repository": {
     "url": "https://github.com/Media-Atlas-Team/swipeharbor-mcp",
     "source": "github"
@@ -13,22 +13,30 @@
     {
       "src": "https://swipeharbor.com/favicon-48x48.png",
       "mimeType": "image/png",
-      "sizes": ["48x48"]
+      "sizes": [
+        "48x48"
+      ]
     },
     {
       "src": "https://swipeharbor.com/favicon-96x96.png",
       "mimeType": "image/png",
-      "sizes": ["96x96"]
+      "sizes": [
+        "96x96"
+      ]
     },
     {
       "src": "https://swipeharbor.com/apple-touch-icon.png",
       "mimeType": "image/png",
-      "sizes": ["180x180"]
+      "sizes": [
+        "180x180"
+      ]
     },
     {
       "src": "https://swipeharbor.com/ship.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "remotes": [
@@ -38,7 +46,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for initialize/tools/list discovery; tool calls use OAuth 2.0 (scope swipeharbor:mcp) or a personal Bearer token (shmcp_...) with active SwipeHarbor Pro ($7 3-day trial, then $79.99/mo) or $149/mo All-Access Bundle.",
+          "description": "Optional for discovery & zero-auth /api/public/search-preview + /api/agent/handoff; OAuth 2.0 or Bearer token (shmcp_...) for full 13-network MCP ($7 3-day Whop trial, then $79.99/mo Pro or $149/mo All-Access Bundle).",
           "isRequired": false,
           "isSecret": true
         }
