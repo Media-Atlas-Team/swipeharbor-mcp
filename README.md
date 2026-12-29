@@ -208,3 +208,12 @@ The MIT license covers these repository files. It does not grant access to the h
 - **2027 GLP-1, Weight Loss & Supplements Ad Report (`24,479` creatives across 9 networks):** [`swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
 - **All-Access Bundle (`$149/mo`) + Mirvio Direct Meta Marketing API v25.0 Bulk Uploader:** [`swipeharbor.com/bundle`](https://swipeharbor.com/bundle) · [`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader) (replaces `$249–$599/mo` AdManage.ai + standalone ad spies in one workflow).
 - **Live Creator Code & 35% Recurring Affiliates:** Use **`CREATOR20`** at Whop checkout for **20% off every recurring payment**, or earn **35% lifetime recurring commissions** at [`swipeharbor.com/affiliates`](https://swipeharbor.com/affiliates) and [`mirvio.ai/affiliates`](https://mirvio.ai/affiliates).
+
+
+---
+
+## Latest 2027 Empirical Reports & All-Access Creative Pipeline
+
+- **2027 Cross-Platform Affiliate Funnels Benchmark (`2,207,785` Executions · `68,713` Affiliate-Hop Chains):** [`https://swipeharbor.com/reports/affiliate-funnels-2027`](https://swipeharbor.com/reports/affiliate-funnels-2027)
+- **2027 YouTube Video & VSL Ads Benchmark (`235,515` Live Creatives):** [`https://swipeharbor.com/reports/youtube-ads-2027`](https://swipeharbor.com/reports/youtube-ads-2027)
+- **All-Access Bundle (`$149/mo` on Whop · Code `CREATOR20` = 20% off recurring):** Pairs SwipeHarbor Pro (`13` live networks + `13` Hosted MCP tools) with **Mirvio Studio** — including the unified **All-in-One Browser CapCut Video Editor + AI Auto-Captions + Auto-Cut Silence** ([`https://mirvio.ai/features/video-editor`](https://mirvio.ai/features/video-editor)) and **Direct Meta Marketing API v25.0 Bulk Uploader** ([`https://mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader)) for **22 combined Hosted MCP tools**.
